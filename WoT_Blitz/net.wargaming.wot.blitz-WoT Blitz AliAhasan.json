@@ -1,0 +1,648 @@
+{
+    "info": {
+        "background_color": "000000FF",
+        "is_joystick": false,
+        "response_cursor_point_icon": false,
+        "transparent_ESC": false,
+        "transparent_keyboard": true,
+        "transparent_mouse": "Mouse_No_Transparent",
+        "transparent_mouse_windows_raw_move_period": 0,
+        "transparent_mouse_windows_raw_move_sensitivity": 1,
+        "transparent_wheel": false,
+        "visibility": true
+    },
+    "keymaps": [
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.8903954802259887,
+                    "rel_y": 0.03714859437751004
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 50,
+                "text": "M",
+                "virtual_key": 77
+            },
+            "rel_work_position": {
+                "rel_x": 0.8903954802259887,
+                "rel_y": 0.03714859437751004
+            },
+            "type": "Click"
+        },
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.9751412429378531,
+                    "rel_y": 0.7550200803212851
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 4,
+                "text": "3",
+                "virtual_key": 51
+            },
+            "rel_work_position": {
+                "rel_x": 0.9751412429378531,
+                "rel_y": 0.7550200803212851
+            },
+            "type": "Click"
+        },
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.9734463276836158,
+                    "rel_y": 0.6576305220883534
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 3,
+                "text": "2",
+                "virtual_key": 50
+            },
+            "rel_work_position": {
+                "rel_x": 0.9734463276836158,
+                "rel_y": 0.6576305220883534
+            },
+            "type": "Click"
+        },
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.9723163841807909,
+                    "rel_y": 0.5773092369477911
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 2,
+                "text": "1",
+                "virtual_key": 49
+            },
+            "rel_work_position": {
+                "rel_x": 0.9723163841807909,
+                "rel_y": 0.5773092369477911
+            },
+            "type": "Click"
+        },
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.9717514124293786,
+                    "rel_y": 0.45481927710843373
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 18,
+                "text": "E",
+                "virtual_key": 69
+            },
+            "rel_work_position": {
+                "rel_x": 0.9717514124293786,
+                "rel_y": 0.45481927710843373
+            },
+            "type": "Click"
+        },
+        {
+            "editor_icon_scale": 1,
+            "fire_option": {
+                "fire_range_policy": "Fire_range_unlimited"
+            },
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.8615819209039548,
+                    "rel_y": 0.6365461847389559
+                },
+                "visibility": true
+            },
+            "input_policy": {
+                "interval": 8
+            },
+            "key": {
+                "device": "mouse",
+                "scan_code": 1,
+                "text": "left_mouse",
+                "virtual_key": 1
+            },
+            "need_fire_and_drag": false,
+            "rel_work_position": {
+                "rel_x": 0.8615819209039548,
+                "rel_y": 0.6365461847389559
+            },
+            "swipehold_info": {
+                "invalid_zone_info": {
+                    "enable": false,
+                    "rel_radius_inside_invalid_zone": 0.005,
+                    "rel_radius_outside_invalid_zone": 0.01
+                },
+                "rel_position": {
+                    "rel_x": 0,
+                    "rel_y": 0
+                },
+                "rel_radius": 0.1,
+                "steps": 6
+            },
+            "type": "Fire"
+        },
+        {
+            "bottom_key": {
+                "device": "keyboard",
+                "scan_code": 31,
+                "text": "S",
+                "virtual_key": 83
+            },
+            "editor_icon_scale": 1.2954545454545454,
+            "first_point_policy": {
+                "handle_type": "Move",
+                "idle_before_first_press": 0,
+                "interval": 32,
+                "move_type": "Constant",
+                "no_press_first_center_point": false,
+                "period": 16,
+                "speed": 100,
+                "steps": 6,
+                "wait_for_second": 8
+            },
+            "hold_center_interval_after_release": 0,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.10564971751412429,
+                    "rel_y": 0.8052208835341366
+                },
+                "visibility": true
+            },
+            "in_line_policy": "Use_Both",
+            "key": {
+                "device": "",
+                "scan_code": 2147483647,
+                "text": "",
+                "virtual_key": 2147483647
+            },
+            "left_key": {
+                "device": "keyboard",
+                "scan_code": 30,
+                "text": "A",
+                "virtual_key": 65
+            },
+            "rel_radius": 0.06440677966101695,
+            "rel_work_position": {
+                "rel_x": 0.10564971751412429,
+                "rel_y": 0.8052208835341366
+            },
+            "right_key": {
+                "device": "keyboard",
+                "scan_code": 32,
+                "text": "D",
+                "virtual_key": 68
+            },
+            "subsequent_point_policy": {
+                "handle_type": "Click",
+                "period": 16,
+                "steps": 6
+            },
+            "target_point_input_compensatory_policy": {
+                "count": 3,
+                "distance": 0.01,
+                "enable": false,
+                "period": 8,
+                "steps": 3,
+                "x_policy": "Default",
+                "x_policy_intercept_phaseshift": 0,
+                "x_policy_slope_period": 1,
+                "y_policy": "Default",
+                "y_policy_intercept_phaseshift": 0,
+                "y_policy_slope_period": 1
+            },
+            "top_key": {
+                "device": "keyboard",
+                "scan_code": 17,
+                "text": "W",
+                "virtual_key": 87
+            },
+            "type": "Swipehold"
+        },
+        {
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.49887005649717514,
+                    "rel_y": 0.46184738955823296
+                },
+                "visibility": true
+            },
+            "input_policy": {
+                "interval": 8
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 59,
+                "text": "F1",
+                "virtual_key": 112
+            },
+            "rel_work_position": {
+                "rel_x": 0.49887005649717514,
+                "rel_y": 0.46184738955823296
+            },
+            "reset_policy": {
+                "auto_reset_period": -1,
+                "need_reset": true,
+                "reset_type": "Range_Window",
+                "reset_wait_interval": 8
+            },
+            "sensitivity_x": 50,
+            "sensitivity_y": 50,
+            "staring_range": {
+                "rel_height": 0.21686746987951808,
+                "rel_width": 0.18192090395480226
+            },
+            "type": "Staring"
+        },
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.05593220338983051,
+                    "rel_y": 0.5853413654618473
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 23,
+                "text": "I",
+                "virtual_key": 73
+            },
+            "rel_work_position": {
+                "rel_x": 0.05593220338983051,
+                "rel_y": 0.5853413654618473
+            },
+            "type": "Click"
+        },
+        {
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.748587570621469,
+                    "rel_y": 0.9116465863453815
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 16,
+                "text": "Q",
+                "virtual_key": 81
+            },
+            "rel_work_position": {
+                "rel_x": 0.748587570621469,
+                "rel_y": 0.9116465863453815
+            },
+            "spell_info": {
+                "range": 60,
+                "rel_position": {
+                    "rel_x": 0.5,
+                    "rel_y": 0.5
+                },
+                "rel_radius": 0.5
+            },
+            "spell_option": {
+                "is_occupy_swipehold_input": false,
+                "left_mouse_control_release": true,
+                "need_spell_direction": true,
+                "spell_mode_policy": "Spell_mode_intelligent",
+                "spell_touch_location_policy": "Spell_touch_location_mouse_dependence",
+                "spell_trigger_policy": "Spell_Trigger_On_Release_Key",
+                "stop_walk_after_spell": false,
+                "walk_with_spell": true
+            },
+            "swipehold_info": {
+                "first_point_policy": {
+                    "handle_type": "Move",
+                    "idle_before_first_press": 0,
+                    "interval": 32,
+                    "move_type": "Constant",
+                    "no_press_first_center_point": false,
+                    "period": 16,
+                    "speed": 100,
+                    "steps": 6,
+                    "wait_for_second": 8
+                },
+                "hold_center_interval_after_release": 0,
+                "in_line_policy": "Use_Both",
+                "interval": 32,
+                "invalid_zone_info": {
+                    "enable": false,
+                    "rel_radius_inside_invalid_zone": 0.005,
+                    "rel_radius_outside_invalid_zone": 0.01
+                },
+                "period": 16,
+                "rel_position": {
+                    "rel_x": 0,
+                    "rel_y": 0
+                },
+                "rel_radius": 0.1,
+                "speed": 100,
+                "start_additional_point_info": {
+                    "distance": 0.01,
+                    "enable": true,
+                    "period": 8,
+                    "steps": 4
+                },
+                "steps": 6,
+                "subsequent_point_policy": {
+                    "handle_type": "Click",
+                    "period": 16,
+                    "steps": 6
+                },
+                "target_point_input_compensatory_policy": {
+                    "count": 3,
+                    "distance": 0.01,
+                    "enable": false,
+                    "period": 8,
+                    "steps": 3,
+                    "x_policy": "Default",
+                    "x_policy_intercept_phaseshift": 0,
+                    "x_policy_slope_period": 1,
+                    "y_policy": "Default",
+                    "y_policy_intercept_phaseshift": 0,
+                    "y_policy_slope_period": 1
+                }
+            },
+            "type": "Spell"
+        },
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.8898305084745762,
+                    "rel_y": 0.7881526104417671
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "mouse",
+                "scan_code": 2,
+                "text": "right_mouse",
+                "virtual_key": 2
+            },
+            "rel_work_position": {
+                "rel_x": 0.8898305084745762,
+                "rel_y": 0.7881526104417671
+            },
+            "type": "Click"
+        },
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.192090395480226,
+                    "rel_y": 0.7761044176706827
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 335,
+                "text": "End",
+                "virtual_key": 35
+            },
+            "rel_work_position": {
+                "rel_x": 0.192090395480226,
+                "rel_y": 0.7761044176706827
+            },
+            "type": "Click"
+        },
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.13728813559322034,
+                    "rel_y": 0.5863453815261044
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 28,
+                "text": "Enter",
+                "virtual_key": 13
+            },
+            "rel_work_position": {
+                "rel_x": 0.13728813559322034,
+                "rel_y": 0.5863453815261044
+            },
+            "type": "Click"
+        },
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.9209039548022598,
+                    "rel_y": 0.45582329317269077
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 10,
+                "text": "9",
+                "virtual_key": 57
+            },
+            "rel_work_position": {
+                "rel_x": 0.9209039548022598,
+                "rel_y": 0.45582329317269077
+            },
+            "type": "Click"
+        },
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.867231638418079,
+                    "rel_y": 0.45582329317269077
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 9,
+                "text": "8",
+                "virtual_key": 56
+            },
+            "rel_work_position": {
+                "rel_x": 0.867231638418079,
+                "rel_y": 0.45582329317269077
+            },
+            "type": "Click"
+        },
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.8214689265536723,
+                    "rel_y": 0.4578313253012048
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 8,
+                "text": "7",
+                "virtual_key": 55
+            },
+            "rel_work_position": {
+                "rel_x": 0.8214689265536723,
+                "rel_y": 0.4578313253012048
+            },
+            "type": "Click"
+        },
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.9728813559322034,
+                    "rel_y": 0.8363453815261044
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 57,
+                "text": "Space",
+                "virtual_key": 32
+            },
+            "rel_work_position": {
+                "rel_x": 0.9728813559322034,
+                "rel_y": 0.8363453815261044
+            },
+            "type": "Click"
+        },
+        {
+            "break_staring": false,
+            "editor_icon_scale": 1,
+            "icon": {
+                "background_color": "00000066",
+                "description": "",
+                "radius_correction": 1,
+                "rel_position": {
+                    "rel_x": 0.9734463276836158,
+                    "rel_y": 0.8373493975903614
+                },
+                "visibility": true
+            },
+            "key": {
+                "device": "keyboard",
+                "scan_code": 5,
+                "text": "4",
+                "virtual_key": 52
+            },
+            "rel_work_position": {
+                "rel_x": 0.9734463276836158,
+                "rel_y": 0.8373493975903614
+            },
+            "type": "Click"
+        }
+    ],
+    "param": {
+        "transparent_joystick_policy": {
+            "protocol_version": 0
+        },
+        "transparent_wheel_policy": {
+            "protocol_version": 0,
+            "sensitivity": 1
+        },
+        "virtual_joystick": {
+            "enable": false
+        },
+        "wheel_policy": {
+            "small_point_move_first": false,
+            "wheel_step_distance": 0.01,
+            "zoom_degree": 45,
+            "zoom_first_interval": 16,
+            "zoom_last_idle": 80,
+            "zoom_margin": 10,
+            "zoom_operation_shortcut_mode": false,
+            "zoom_period": 14,
+            "zoom_step_distance": 0.00325,
+            "zoom_steps": 8
+        }
+    }
+}
